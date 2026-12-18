@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazin Grazin Boards | Handcrafted Charcuterie in Oklahoma</title>
+<meta name="description" content="Handcrafted charcuterie boards, snack boxes, charcuterie cups and grazing tables made with seasonal ingredients. Call or text Casey at (405) 476-5526 to order.">
+<meta property="og:title" content="Amazin Grazin Boards">
+<meta property="og:description" content="Handcrafted charcuterie boards, cups, snack boxes and grazing tables for every occasion.">
+<meta property="og:image" content="img/gallery/img_7569.jpg">
+<meta name="theme-color" content="#2f3a2b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#faf6ef; --paper:#f3ece0; --ink:#1f241c; --muted:#5d6457;
+  --olive:#2f3a2b; --sage:#7d8f69; --berry:#a3324a; --gold:#c9943d;
+  --radius:18px; --shadow:0 10px 30px rgba(31,36,28,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;letter-spacing:-.01em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--berry)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .2s,color .2s;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--berry);color:#fff}
+.btn-primary:hover{background:#8a2a3e}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-light{background:#fff;color:var(--olive)}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(31,36,28,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.35rem;text-decoration:none;display:flex;align-items:center;gap:.55rem}
+.logo span{color:var(--berry);font-style:italic;font-weight:600}
+.logo-mark{width:36px;height:36px;border-radius:50%;background:var(--olive);color:var(--cream);display:grid;place-items:center;font-size:1rem;font-style:italic}
+.nav ul{display:flex;gap:2rem;list-style:none;align-items:center}
+.nav ul a{text-decoration:none;font-weight:500;font-size:.95rem}
+.nav ul a:not(.btn):hover{color:var(--berry)}
+.nav .btn{padding:.6rem 1.15rem;font-size:.9rem}
+.menu-toggle{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{padding:4.5rem 0 5rem}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:3.5rem;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.5vw,4.6rem);margin:.8rem 0 1.25rem}
+.hero h1 em{color:var(--berry)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:34rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-meta{display:flex;gap:2rem;margin-top:2.5rem;flex-wrap:wrap}
+.hero-meta div{font-size:.9rem;color:var(--muted)}
+.hero-meta strong{display:block;font-family:Fraunces,serif;font-size:1.6rem;color:var(--ink)}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:220px 220px;gap:14px}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.collage img:first-child{grid-row:span 2}
+
+/* features */
+.strip{background:var(--olive);color:var(--cream);padding:3rem 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.strip h3{font-size:1.15rem;margin-bottom:.35rem;color:#fff}
+.strip p{font-size:.92rem;opacity:.8}
+.strip .ic{font-size:1.6rem;margin-bottom:.6rem}
+
+section.block{padding:6rem 0}
+.head{max-width:40rem;margin-bottom:3rem}
+.head h2{font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 .8rem}
+.head p{color:var(--muted);font-size:1.05rem}
+
+/* menu */
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(31,36,28,.06);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card-img{aspect-ratio:4/3;overflow:hidden;position:relative}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.05)}
+.badge{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);padding:.3rem .75rem;border-radius:999px;font-size:.78rem;font-weight:600}
+.card-body{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
+.card-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.card h3{font-size:1.3rem}
+.price{font-family:Fraunces,serif;font-weight:700;font-size:1.35rem;color:var(--berry);white-space:nowrap}
+.card p{color:var(--muted);font-size:.94rem}
+.card ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.4rem}
+.card li{background:var(--paper);font-size:.78rem;padding:.25rem .65rem;border-radius:999px}
+.card .order{margin-top:.6rem;font-weight:600;color:var(--olive);font-size:.92rem;text-decoration:none}
+.card .order:hover{color:var(--berry)}
+.note{margin-top:2rem;font-size:.88rem;color:var(--muted);text-align:center}
+
+/* events */
+.events{background:var(--paper)}
+.events-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.events img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.events ul{list-style:none;margin:1.5rem 0 2rem;display:grid;gap:.8rem}
+.events li{display:flex;gap:.75rem;align-items:flex-start}
+.events li::before{content:"✦";color:var(--gold)}
+
+/* gallery */
+.gallery{columns:4 240px;column-gap:14px}
+.gallery button{all:unset;display:block;margin-bottom:14px;border-radius:14px;overflow:hidden;cursor:zoom-in;break-inside:avoid}
+.gallery img{width:100%;transition:transform .4s,filter .3s}
+.gallery button:hover img{transform:scale(1.04);filter:brightness(1.05)}
+.gallery button:focus-visible{outline:3px solid var(--berry);outline-offset:2px}
+.lightbox{position:fixed;inset:0;background:rgba(15,18,13,.92);display:none;place-items:center;z-index:100;padding:2rem}
+.lightbox.open{display:grid}
+.lightbox img{max-height:88vh;max-width:92vw;border-radius:12px}
+.lb-btn{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:52px;height:52px;border-radius:50%;font-size:1.5rem;cursor:pointer}
+.lb-btn:hover{background:rgba(255,255,255,.25)}
+.lb-close{top:20px;right:20px}.lb-prev{left:20px;top:50%}.lb-next{right:20px;top:50%}
+
+/* contact */
+.contact{background:var(--olive);color:var(--cream)}
+.contact .eyebrow{color:var(--gold)}
+.contact .head p{color:rgba(250,246,239,.75)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:4rem}
+.info{display:grid;gap:1.5rem;align-content:start}
+.info-item{display:flex;gap:1rem;align-items:flex-start}
+.info-item .ic{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;font-size:1.2rem;flex-shrink:0}
+.info-item small{display:block;opacity:.65;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
+.info-item a,.info-item strong{font-size:1.15rem;font-weight:600;text-decoration:none}
+form{background:var(--cream);color:var(--ink);border-radius:var(--radius);padding:2.2rem;display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+form h3{grid-column:1/-1;font-size:1.5rem}
+form label{display:grid;gap:.35rem;font-size:.85rem;font-weight:600}
+form .full{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:.75rem .9rem;border:1.5px solid #ddd5c7;border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 3px rgba(125,143,105,.2)}
+textarea{min-height:110px;resize:vertical}
+form .btn{grid-column:1/-1;justify-content:center}
+form .hint{grid-column:1/-1;font-size:.8rem;color:var(--muted);text-align:center}
+
+footer{background:#1a2017;color:rgba(250,246,239,.7);padding:2.5rem 0;font-size:.88rem}
+.foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+footer .logo{color:var(--cream);font-size:1.15rem}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  .hero-grid,.events-grid,.contact-grid{grid-template-columns:1fr;gap:2.5rem}
+  .menu-grid{grid-template-columns:repeat(2,1fr)}
+  .strip-grid{grid-template-columns:repeat(2,1fr)}
+  .collage{grid-template-rows:180px 180px}
+}
+@media (max-width:720px){
+  .menu-toggle{display:block}
+  .nav ul{position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--cream);padding:1.5rem;gap:1.2rem;border-bottom:1px solid rgba(31,36,28,.1);display:none}
+  .nav ul.open{display:flex}
+  .menu-grid{grid-template-columns:1fr}
+  form{grid-template-columns:1fr;padding:1.5rem}
+  section.block{padding:4.5rem 0}
+  .hero{padding:2.5rem 0 4rem}
+  .strip-grid{grid-template-columns:1fr 1fr;gap:1.5rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a href="#top" class="logo"><span class="logo-mark">ag</span>Amazin <span>Grazin</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="btn btn-primary" href="tel:+14054765526">Call (405) 476-5526</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Handcrafted charcuterie · Oklahoma</span>
+        <h1>Boards worth <em>gathering</em> around.</h1>
+        <p class="lead">Seasonal cheeses, cured meats, fresh fruit and all the little extras, arranged by hand into edible centerpieces for birthdays, showers, office lunches and everything in between.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#menu">See the menu</a>
+          <a class="btn btn-ghost" href="#contact">Plan an event</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>From $10</strong>per charcuterie cup</div>
+          <div><strong>2–20+</strong>guests per board</div>
+          <div><strong>Custom</strong>numbers, letters &amp; tables</div>
+        </div>
+      </div>
+      <div class="collage reveal">
+        <img src="img/gallery/img_7601.jpg" alt="Number-shaped charcuterie boards filled with fruit, cheese, meats and vegetables">
+        <img src="img/gallery/img_7226.jpg" alt="Individual charcuterie cups with crackers, salami, strawberries and pickles">
+        <img src="img/gallery/img_7569.jpg" alt="Full grazing table spread for a corporate event">
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap strip-grid">
+      <div class="reveal"><div class="ic">🧀</div><h3>Premium picks</h3><p>Hand-selected cheeses and cured meats in every build.</p></div>
+      <div class="reveal"><div class="ic">🍓</div><h3>Seasonal &amp; fresh</h3><p>Fruit, veggies and spreads chosen for what's best right now.</p></div>
+      <div class="reveal"><div class="ic">✨</div><h3>Fully custom</h3><p>Themes, colors, shapes and numbers to match your party.</p></div>
+      <div class="reveal"><div class="ic">📞</div><h3>Personal service</h3><p>Order directly with Casey, no call centers.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="menu">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">The menu</span>
+        <h2>Something for every size of get-together</h2>
+        <p>From a single snack box to an extra-large board for twenty, every piece is built to order with seasonal ingredients.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="card reveal">
+          <div class="card-img"><img src="img/products/cups.jpg" alt="Individual charcuterie cups" loading="lazy"><span class="badge">Min. 10</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Charcuterie Cups</h3><span class="price">$10</span></div>
+            <p>12 oz cups that are completely customizable. Typically three cheeses, a cured meat skewer, a fresh fruit skewer, nuts, individually packaged crackers, plus sweets and decor.</p>
+            <ul><li>Individual</li><li>Great for parties</li></ul>
+            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/individual-charcuterie-cups">Order online →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img"><img src="img/products/snack-box.jpg" alt="7 by 5 inch personal snack box" loading="lazy"><span class="badge">Serves 1</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>7×5" Snack Box</h3><span class="price">$15</span></div>
+            <p>Two cheeses, two cured meats, fruit, nuts and assorted charcuterie goodies and decor, boxed for one.</p>
+            <ul><li>Personal</li><li>Lunches &amp; gifts</li></ul>
+            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/7x5-personal-snack-boxes">Order online →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img"><img src="img/products/small.jpg" alt="11 inch small charcuterie board" loading="lazy"><span class="badge">Serves 2–4</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>11" Small Board</h3><span class="price">$65</span></div>
+            <p>1–2 premium cheeses, 1–2 cured meats, fresh fruit and nuts, with a sleeve of crackers and spreads.</p>
+            <ul><li>Graze on palm</li><li>Date night</li></ul>
+            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/11-small-graze-on-palm-board">Order online →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img"><img src="img/products/medium.jpg" alt="13 inch medium round charcuterie board" loading="lazy"><span class="badge">Serves 4–6</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>13" Medium Board</h3><span class="price">$95</span></div>
+            <p>2–3 premium cheeses, 2–3 cured meats, fresh fruit and nuts, with crackers and jams.</p>
+            <ul><li>Graze on palm</li><li>Small gatherings</li></ul>
+            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/13-medium-graze-on-palm-board">Order online →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img"><img src="img/products/large.jpg" alt="14 by 11 inch large charcuterie board" loading="lazy"><span class="badge">Serves 8–10</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>14×11 Large Board</h3><span class="price">$135</span></div>
+            <p>3–4 premium cheeses, 3–4 cured meats, fresh fruit and nuts, with crackers, jams and spreads.</p>
+            <ul><li>Graze on palm</li><li>Parties</li></ul>
+            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/14x11-large-graze-on-palm-board">Order online →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img"><img src="img/products/xl.jpg" alt="Extra large charcuterie board" loading="lazy"><span class="badge">Serves 12–20</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>X-Large Board</h3><span class="price">$215</span></div>
+            <p>3–4 premium cheeses, 3 cured meats, fresh fruit and nuts, with crackers, jams and spreads: a true showpiece.</p>
+            <ul><li>Graze on palm</li><li>Big celebrations</li></ul>
+            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/x-large-graze-on-palm-board">Order online →</a>
+          </div>
+        </article>
+      </div>
+      <p class="note">⚠️ Our products are <strong>not allergen-free</strong>. Please mention any dietary needs when you order.</p>
+    </div>
+  </section>
+
+  <section class="block events" id="events">
+    <div class="wrap events-grid">
+      <img class="reveal" src="img/gallery/img_7542.jpg" alt="Grazing spread set up for an event" loading="lazy">
+      <div class="reveal">
+        <span class="eyebrow">Events &amp; custom orders</span>
+        <h2 style="font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 1rem">Grazing tables, number boards &amp; more</h2>
+        <p style="color:var(--muted)">Need something bigger or more personal? We build custom spreads for milestones, corporate events and showers.</p>
+        <ul>
+          <li>Full grazing tables for offices, teams and venues</li>
+          <li>Number &amp; letter boards for birthdays and anniversaries</li>
+          <li>Bulk charcuterie cups and snack boxes for parties</li>
+          <li>Colors and themes to match your celebration</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">Request a quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="gallery">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">Gallery</span>
+        <h2>Fresh off the board</h2>
+        <p>A look at some of our recent creations. Tap any photo to see it larger.</p>
+      </div>
+      <div class="gallery" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <div class="head" style="margin-bottom:2rem">
+          <span class="eyebrow">Let's plan your spread</span>
+          <h2>Get in touch</h2>
+          <p>Call or text Casey to place an order, ask about custom work, or check availability for your date.</p>
+        </div>
+        <div class="info">
+          <div class="info-item"><div class="ic">👋</div><div><small>Owner</small><strong>Casey McClain</strong></div></div>
+          <div class="info-item"><div class="ic">📞</div><div><small>Call or text</small><a href="tel:+14054765526">(405) 476-5526</a></div></div>
+          <div class="info-item"><div class="ic">🕘</div><div><small>Hours</small><strong>9:00 am – 5:00 pm</strong></div></div>
+        </div>
+      </div>
+      <form id="orderForm" class="reveal">
+        <h3>Order inquiry</h3>
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Event date<input name="date" type="date"></label>
+        <label>What are you interested in?
+          <select name="item">
+            <option>Charcuterie Cups</option><option>Snack Boxes</option><option>Small Board</option><option>Medium Board</option><option>Large Board</option><option>X-Large Board</option><option>Grazing Table / Custom</option>
+          </select>
+        </label>
+        <label>Guest count<input name="guests" type="number" min="1" inputmode="numeric"></label>
+        <label class="full">Details<textarea name="msg" placeholder="Theme, colors, dietary needs, pickup or delivery…"></textarea></label>
+        <button class="btn btn-primary" type="submit">Text my request to Casey</button>
+        <p class="hint">Opens your messaging app with your request filled in, ready to send.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a href="#top" class="logo"><span class="logo-mark">ag</span>Amazin Grazin Boards LLC</a>
+    <span>© <span id="yr"></span> Amazin Grazin Boards LLC · (405) 476-5526</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" aria-label="Previous photo">‹</button>
+  <img alt="">
+  <button class="lb-btn lb-next" aria-label="Next photo">›</button>
+</div>
+
+<script>
+const photos=["7601","7569","7226","7519","7541","7199","7228","7490","7542","7636","7403","7500","7497","7210","7291","7495"];
+const grid=document.getElementById('galleryGrid');
+photos.forEach((p,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Open photo '+(i+1));b.innerHTML=`<img src="img/gallery/img_${p}.jpg" alt="Charcuterie creation ${i+1}" loading="lazy">`;b.onclick=()=>openLb(i);grid.appendChild(b)});
+const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img');let cur=0;
+function show(i){cur=(i+photos.length)%photos.length;lbImg.src=`img/gallery/img_${photos[cur]}.jpg`;lbImg.alt=`Charcuterie creation ${cur+1}`}
+function openLb(i){show(i);lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lb-close').focus()}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';grid.children[cur]?.focus()}
+lb.querySelector('.lb-close').onclick=closeLb;lb.querySelector('.lb-prev').onclick=()=>show(cur-1);lb.querySelector('.lb-next').onclick=()=>show(cur+1);
+lb.onclick=e=>{if(e.target===lb)closeLb()};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+
+const tog=document.querySelector('.menu-toggle'),ul=document.querySelector('.nav ul');
+tog.onclick=()=>{const o=ul.classList.toggle('open');tog.setAttribute('aria-expanded',o)};
+ul.querySelectorAll('a').forEach(a=>a.onclick=()=>{ul.classList.remove('open');tog.setAttribute('aria-expanded',false)});
+
+document.getElementById('orderForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+  const body=`Hi Casey! Order inquiry from ${f.get('name')}.\nInterested in: ${f.get('item')}${f.get('guests')?`\nGuests: ${f.get('guests')}`:''}${f.get('date')?`\nDate: ${f.get('date')}`:''}${f.get('msg')?`\nDetails: ${f.get('msg')}`:''}`;
+  location.href='sms:+14054765526?&body='+encodeURIComponent(body)};
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
