@@ -1,5 +1,5 @@
-/* Amazing Grazin Boards
-   Colors come from Casey's own rainbow board (beet, squash, leaf) and the black jar label. */
+/* Amazin Grazin Boards
+   Colors come from Casey's own rainbow board (beet, squash, leaf) and the black logo. */
 @font-face{font-family:Archivo;src:url(fonts/archivo-variable.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 
 :root{
@@ -31,7 +31,6 @@ button,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:3px}
 [hidden]{display:none!important}
-.defs{position:absolute}
 .wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--gutter)}
 .lede{max-width:58ch;font-size:1.08rem;margin-top:.8rem}
 .skip{position:fixed;left:12px;top:-80px;z-index:60;background:var(--ink);color:#fff;padding:12px 18px}
@@ -51,8 +50,7 @@ button{cursor:pointer}
 /* header */
 .top{display:none}
 .nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;height:68px;padding-inline:max(var(--gutter),calc((100vw - 1360px)/2 + var(--gutter)));background:#fff}
-.brand svg{height:50px;width:95px;overflow:visible}
-.brand{stroke-width:21}
+.brand img{height:58px;width:auto}
 .links{display:flex;align-items:center;gap:clamp(18px,2.6vw,38px);font-weight:600}
 .links a{text-decoration:none;padding:10px 0}
 .links a:hover{text-decoration:underline;text-decoration-thickness:2px}
@@ -111,6 +109,14 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border:7px solid var(
 .item.match::before{content:attr(data-fit);position:absolute;z-index:1;left:0;top:14px;background:var(--squash);padding:5px 12px;font-weight:700;font-size:.95rem}
 .allergy{margin-top:40px;padding-top:20px;border-top:2px solid var(--ink);max-width:none}
 
+/* charcuterie trees */
+.trees{background:var(--blush)}
+.trees .wrap{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:clamp(24px,3.4vw,52px);align-items:center;padding-block:clamp(48px,6vw,88px)}
+.trees .say p{font-size:1.08rem;margin-top:.9rem;max-width:46ch}
+.trees .btn{margin-top:22px}
+.trees figure{align-self:start}
+.trees img{width:100%;aspect-ratio:7/10;object-fit:cover;object-position:50% 72%;border-radius:5px}
+
 /* letter boards */
 .letters{background:var(--leaf)}
 .letters>.wrap{padding-block:clamp(48px,6vw,88px)}
@@ -133,7 +139,7 @@ figcaption{margin-top:10px;font-size:1rem;font-weight:550}
 
 /* grazing tables */
 .tables{background:var(--ink);color:#fff}
-.tables .wide-shot{width:100%;height:clamp(280px,48vw,720px);object-fit:cover;object-position:50% 62%;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.tables .wide-shot{width:100%;height:clamp(280px,48vw,720px);object-fit:cover;object-position:50% 50%;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
 .tables>.wrap{padding-bottom:clamp(48px,6vw,88px)}
 .pitch{display:grid;grid-template-columns:1.1fr 1fr;gap:20px clamp(32px,6vw,96px);padding-top:clamp(20px,2.4vw,32px)}
 .pitch p{font-size:1.08rem;margin-bottom:.9rem;max-width:54ch}
@@ -167,6 +173,16 @@ dialog button svg{width:26px;fill:none;stroke:currentColor;stroke-width:2.6;stro
 #v-prev{left:14px;top:calc(50% - 27px)}#v-next{right:14px;top:calc(50% - 27px)}#v-close{right:14px;top:14px}
 dialog :focus-visible{outline-color:var(--squash);border-radius:50%}
 
+/* about */
+.about{background:var(--squash)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,6vw,96px);align-items:center;padding-block:clamp(48px,6vw,88px)}
+.about img{width:100%;border-radius:5px}
+.about blockquote{margin:1.1rem 0 1.3rem}
+.about blockquote p{font-size:clamp(1.25rem,1.9vw,1.6rem);font-weight:650;line-height:1.3;text-wrap:pretty}
+.about cite{display:block;margin-top:.4rem;font-style:normal}
+.about div>p{font-size:1.08rem;max-width:50ch;margin-top:1rem}
+.about .btn{margin-top:6px}
+
 /* order */
 .order{background:var(--beet);color:#fff}
 .order>.wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:40px clamp(32px,6vw,96px);padding-block:clamp(48px,6vw,88px)}
@@ -197,7 +213,8 @@ dialog :focus-visible{outline-color:var(--squash);border-radius:50%}
 .send dt{font-size:.98rem;opacity:.86}
 .send dd{font-weight:650;font-size:1.12rem}
 
-footer{background:var(--ink);color:#fff}
+footer{background:#000;color:#fff}
+footer p:last-child a+a{margin-left:22px}
 footer .wrap{display:flex;align-items:center;gap:26px;padding-block:32px}
 footer .label{width:104px;height:104px;flex:none}
 footer p:last-child{margin-left:auto}
@@ -212,6 +229,8 @@ footer p:last-child{margin-left:auto}
   .item.wide .body{padding-top:16px;justify-content:flex-start}
   .item.wide .btn{margin-top:auto}
   .grid{grid-template-columns:repeat(3,1fr)}
+  .trees .wrap{grid-template-columns:1fr 1fr;align-items:start;gap:26px 20px}
+  .trees .say{grid-column:1/-1}
   .row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(var(--gutter)*-1);padding-inline:var(--gutter);scroll-padding-inline:var(--gutter);padding-bottom:6px}
   .row figure{flex:0 0 min(60vw,280px);scroll-snap-align:start}
   .row figure:first-child{flex:0 0 min(80vw,520px)}
@@ -226,17 +245,19 @@ footer p:last-child{margin-left:auto}
   .top .call{font-weight:650;text-decoration:none;padding:10px 0}
   .nav{height:50px}
   .nav .brand,.nav .order-link,.nav .phone{display:none}
-  .links{width:100%;justify-content:space-between;gap:0}
+  .links{width:100%;justify-content:space-between;gap:0;font-size:clamp(.94rem,4.4vw,1.06rem)}
   .spread{height:min(54svh,470px)}
   .spread .label{height:auto;width:min(70vw,86%)}
   .spread img{object-position:50% 40%}
   .twine.across{height:10px}.twine.down{width:10px}
-  .intro,.finder .wrap,.pitch,.order>.wrap,.proof{grid-template-columns:1fr}
+  .intro,.finder .wrap,.pitch,.about .wrap,.order>.wrap,.proof{grid-template-columns:1fr}
   .actions .btn{flex:1}
   .num{justify-content:space-between}
   .answer{min-height:0}
   .answer>div{min-height:188px}
   .answer .btn{width:100%}
+  .trees .wrap{gap:22px 12px}
+  .trees .btn,.about .btn{width:100%}
   .items{grid-template-columns:1fr;gap:0;margin-top:24px}
   .item,.item.wide{display:grid;grid-template-columns:38% 1fr;gap:16px;align-items:start;padding:20px 0;border-top:1px solid var(--line)}
   .item>img,.item.wide>img{aspect-ratio:3/4;width:100%}

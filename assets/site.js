@@ -1,4 +1,4 @@
-/* Amazing Grazin Boards. Prices and sizes live in MENU; everything else reads from it.
+/* Amazin Grazin Boards. Prices and sizes live in MENU; everything else reads from it.
    If a price changes, update it here and in index.html (the menu cards and the structured data). */
 (() => {
   'use strict';
@@ -11,6 +11,7 @@
     xl:     { name: 'X-Large board',    many: 'X-Large boards',    price: 215, min: 12, max: 20 },
     cups:   { name: 'Charcuterie cup',  many: 'Charcuterie cups',  price: 10,  least: 10 },
     boxes:  { name: 'Snack box',        many: 'Snack boxes',       price: 15 },
+    tree:   { name: 'Charcuterie tree', quote: true },
     table:  { name: 'Grazing table',    quote: true }
   };
   const BOARDS = ['small', 'medium', 'large', 'xl'];

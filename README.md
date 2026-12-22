@@ -1,6 +1,6 @@
-# Amazing Grazin Boards
+# Amazin Grazin Boards
 
-Website for Amazing Grazin Boards LLC: charcuterie boards, cups, letter boards and grazing tables by Casey McClain.
+Website for Amazin Grazin Boards LLC: charcuterie boards, cups, trees, letter boards and grazing tables by Casey McClain in Newcastle, Oklahoma.
 
 Live at https://ursader.github.io/amazin-grazin-boards/
 
@@ -26,4 +26,4 @@ Photos are WebP in several widths (`name-480.webp`, `name-960.webp`, `name-1600.
 
 ## Credits
 
-The typeface is [Archivo](https://fonts.google.com/specimen/Archivo), used under the SIL Open Font License (`assets/fonts/OFL.txt`). The logo is redrawn from the printed label on the cups and boxes.
+The typeface is [Archivo](https://fonts.google.com/specimen/Archivo), used under the SIL Open Font License (`assets/fonts/OFL.txt`). The logo and the newer photos come from the business's [Facebook page](https://www.facebook.com/profile.php?id=61590153669429).
