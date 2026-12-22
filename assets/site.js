@@ -368,7 +368,10 @@
 
   /* ---------- scroll: the board turns, the long table opens up, the header steps aside ---------- */
 
-  const head = $('header'), board = $('#board'), plate = $('#plate'), pano = $('#pano');
+  const head = $('header'), board = $('#board'), plate = $('#plate'), pano = $('#pano'), hello = $('.hello');
+  // The header picks up the logo once the big one has scrolled away
+  const home = () => head.classList.toggle('home', hello.getBoundingClientRect().bottom > 90);
+  home();
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   let last = scrollY, angle = 0, running = false;
   function frame() {
@@ -385,6 +388,7 @@
   addEventListener('scroll', () => {
     const y = scrollY;
     if (Math.abs(y - last) > 6) { head.classList.toggle('away', y > last && y > 300); last = y; }
+    home();
     wake();
   }, { passive: true });
   addEventListener('resize', wake);

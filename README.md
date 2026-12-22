@@ -16,10 +16,10 @@ Plain HTML, CSS and JavaScript with no build step. Pushing to `main` publishes i
 | Wording, photo captions | `index.html` |
 | Hours | The order section and the `ld+json` block in `index.html`, plus the "open now" check near the end of `assets/site.js` |
 | Phone number | Search for `4054765526` and `476-5526` in `index.html` and `assets/site.js` |
-| Colors | The variables at the top of `assets/site.css` |
+| Colors, spacing, typefaces | The variables at the top of `assets/site.css` |
 | Gallery photos | The buttons inside `#grid` in `index.html`. `--r` is the photo's width divided by its height |
 
-After changing `assets/site.css` or `assets/site.js`, raise the `?v=4` number on their links in `index.html` so returning visitors get the new files.
+After changing `assets/site.css` or `assets/site.js`, raise the `?v=` number on their links in `index.html` so returning visitors get the new files.
 
 ## Earlier versions
 
@@ -31,10 +31,19 @@ The `v2` and `v3` tags mark the last commit where each was the main page. To go 
 
 GitHub Pages can't take payments or send email. The order form writes a text message, which the visitor sends to Casey from their phone or copies from a computer. A link to the existing online shop covers card payments.
 
+## Logo
+
+The round logo from the business's Facebook page, split into parts so it sits directly on the page instead of on a black disc:
+
+- `assets/img/wreath-*.webp`: the olive wreath, with a transparent background
+- `assets/img/lockup.svg`: the lettering with "Boards" beneath it
+- `assets/img/lettering-cream.svg` and `lettering-ink.svg`: the lettering alone, for dark and light backgrounds
+- `assets/img/logo-*.webp`: the original round logo, used by version 3
+
 ## Photos
 
 Photos are WebP in several widths (`name-480.webp`, `name-960.webp`, `name-1600.webp`). `round-*.webp` is the medium board cut out of its background for the top of the page. Remove location data from new photos before adding them.
 
 ## Credits
 
-The typefaces are [Ysabeau](https://fonts.google.com/specimen/Ysabeau), [Archivo](https://fonts.google.com/specimen/Archivo) (letter board preview) and [Shrikhand](https://fonts.google.com/specimen/Shrikhand) (version 3), used under the SIL Open Font License. The license texts are in `assets/fonts`. The logo and the newer photos come from the business's [Facebook page](https://www.facebook.com/profile.php?id=61590153669429).
+The typefaces are [Libre Caslon Display](https://fonts.google.com/specimen/Libre+Caslon+Display), [Ysabeau](https://fonts.google.com/specimen/Ysabeau), [Archivo](https://fonts.google.com/specimen/Archivo) (letter board preview) and [Shrikhand](https://fonts.google.com/specimen/Shrikhand) (version 3), used under the SIL Open Font License. The license texts are in `assets/fonts`. The logo and the newer photos come from the business's [Facebook page](https://www.facebook.com/profile.php?id=61590153669429).
