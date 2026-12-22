@@ -17,9 +17,10 @@ Plain HTML, CSS and JavaScript with no build step. Pushing to `main` publishes i
 | Hours | The order section and the `ld+json` block in `index.html`, plus the "open now" check near the end of `assets/site.js` |
 | Phone number | Search for `4054765526` and `476-5526` in `index.html` and `assets/site.js` |
 | Colors, spacing, typefaces | The variables at the top of `assets/site.css` |
+| Letter board preview | `assets/letters.js`. It packs whole pieces of food into each letter. The pieces are in `assets/img/pieces.webp`, and their positions are at the top of the file |
 | Gallery photos | The buttons inside `#grid` in `index.html`. `--r` is the photo's width divided by its height |
 
-After changing `assets/site.css` or `assets/site.js`, raise the `?v=` number on their links in `index.html` so returning visitors get the new files.
+After changing `assets/site.css`, `assets/site.js` or `assets/letters.js`, raise the `?v=` number on their links in `index.html` so returning visitors get the new files.
 
 ## Earlier versions
 

@@ -170,11 +170,10 @@ figcaption { padding-top: 10px; font-size: 18px; line-height: 1.35; }
 .trees .two { grid-column: 3; align-self: end; margin-top: 48px; }
 
 .letters { padding-block: var(--gap) clamp(72px, 9vw, 148px); }
-#tray { width: 100%; height: min(20vw, 290px); margin: clamp(40px, 5.4vw, 88px) 0 clamp(20px, 2.6vw, 40px); overflow: visible; }
-#tray text { font: 900 300px Archivo, Arial, sans-serif; }
-#tray .cast { fill: rgb(36 16 26 / .1); }
-#tray .inner { fill: none; stroke: rgb(36 16 26 / .3); stroke-width: 11; }
-#tray .wall { fill: none; stroke: #fff; stroke-width: 7; stroke-linejoin: round; }
+#tray { display: flex; flex-direction: column; align-items: center; justify-content: end; min-height: min(24vw, 326px); margin: clamp(28px, 4vw, 64px) 0 clamp(14px, 1.8vw, 28px); }
+#tray .line { display: flex; }
+#tray .letter { position: relative; }
+#tray canvas { position: absolute; top: 0; max-width: none; }
 #tray .pop { animation: settle .7s var(--ease); }
 @keyframes settle { from { opacity: 0; transform: translateY(-12px); } }
 .speller { display: flex; align-items: end; justify-content: center; gap: 22px; margin-bottom: clamp(52px, 6.6vw, 108px); }
@@ -302,7 +301,7 @@ footer a { display: inline-block; padding: 9px 13px; }
   .trees { display: block; }
   .trees .say { margin-top: 32px; }
   .trees .two { width: 74%; margin: 44px 0 0 auto; }
-  #tray { height: 30vw; }
+  #tray { margin-inline: calc(var(--gut) * -.6); }
   .speller { flex-wrap: wrap; }
   .grid { gap: 8px; }
   .vow { --q: 100vw; margin-inline: calc(var(--gut) * -1); }

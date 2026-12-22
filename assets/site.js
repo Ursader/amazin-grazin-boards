@@ -247,33 +247,91 @@
 
   /* ---------- letter boards ---------- */
 
-  const tray = $('#tray');
-  const FOOD = 10;
-  const pen = document.createElement('canvas').getContext('2d');
-  let shown = '';
+  // letters.js decides which food goes where and draws it; this part sizes the letters and keeps up with typing
+  const tray = $('#tray'), trays = window.LetterTrays;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const tick = () => new Promise(done => setTimeout(done));
+  const idle = () => new Promise(done => window.requestIdleCallback ? requestIdleCallback(done, { timeout: 1500 }) : setTimeout(done, 60));
+  let word = '', kept = new Map(), turn = 0, awake = false, later = 0;
 
-  function drawTray(word) {
-    pen.font = '900 300px Archivo, Arial, sans-serif';
-    const defs = svg('defs', {});
-    const out = [];
-    let x = 14, i = 0;
-    for (const ch of word) {
-      if (ch === ' ') { x += 90; i++; continue; }
-      const w = pen.measureText(ch).width;
-      const food = (i * 3 + 7) % FOOD + 1;
-      const id = 'food' + i;
-      defs.append(svg('pattern', { id, patternUnits: 'userSpaceOnUse', x: 0, y: 0, width: 280, height: 280 },
-        svg('image', { href: `assets/img/t${food}-460.webp`, width: 280, height: 280, preserveAspectRatio: 'xMidYMid slice' })));
-      const t = (cls, dx, dy, extra) => svg('text', { class: cls, x: dx, y: 232 + dy, ...extra }, ch);
-      const inner = svg('g', ch === shown[i] ? {} : { class: 'pop' }, t('cast', 9, 13), t('food', 0, 0, { fill: `url(#${id})` }), t('inner', 0, 0), t('wall', 0, 0));
-      out.push(svg('g', { transform: `translate(${x.toFixed(1)} 0)` }, inner));
-      x += w + 22;
-      i++;
-    }
-    tray.replaceChildren(defs, ...out);
-    tray.setAttribute('viewBox', `0 0 ${Math.max(420, x).toFixed(0)} 262`);
+  function drawTray(next) {
+    word = next;
     tray.setAttribute('aria-label', 'Letter board preview: ' + word);
-    shown = word;
+    if (awake) layTray();
+  }
+
+  // As large as fits. A space starts a new line when that makes the letters clearly bigger.
+  function fitTray() {
+    const size = lines => Math.min(1.25, tray.clientWidth / Math.max(...lines.map(l => [...l].reduce((sum, ch) => sum + (ch === ' ' ? 80 : trays.widthOf(ch) + 18), 0))));
+    const one = [word], two = word.split(' ');
+    const lines = size(two) > size(one) * 1.2 ? two : one, s = size(lines);
+    tray.style.minHeight = lines.length * trays.TALL * s + 'px';
+    return { lines, s, sharp: s * Math.min(3, Math.max(1, devicePixelRatio)) };
+  }
+
+  function place(letter, s) {
+    const { canvas, box, ch } = letter;
+    box.style.width = (trays.widthOf(ch) + 18) * s + 'px';
+    box.style.height = trays.TALL * s + 'px';
+    if (canvas) { canvas.style.width = (trays.widthOf(ch) + trays.PAD * 2) * s + 'px'; canvas.style.left = (9 - trays.PAD) * s + 'px'; }
+  }
+
+  async function layTray() {
+    const mine = ++turn;
+    await trays.load();
+    if (mine !== turn) return;
+    const { lines, s, sharp } = fitTray(), now = new Map();
+    let spot = 0;
+    tray.replaceChildren(...lines.map(line => {
+      const row = el('div', { className: 'line' });
+      for (const ch of line) {
+        if (ch === ' ') { const space = el('span'); space.style.width = 80 * s + 'px'; row.append(space); }
+        else {
+          const old = kept.get(spot), letter = old && old.ch === ch ? old : { ch, spot, box: el('span', { className: 'letter' }) };
+          place(letter, s); now.set(spot, letter); row.append(letter.box);
+        }
+        spot++;
+      }
+      spot++;
+      return row;
+    }));
+    kept = now;
+    clearTimeout(later);
+    const last = { kinds: [], dips: 0 };
+    let fresh = 0;
+    for (const letter of kept.values()) {
+      if (!letter.canvas) { await tick(); if (mine !== turn) return; }
+      const plan = trays.plan(letter.ch, letter.spot, last);
+      if (letter.canvas) continue;
+      letter.canvas = trays.fill(plan, sharp, calm.matches ? 0 : 60 + 90 * fresh++);
+      letter.sharp = sharp;
+      letter.canvas.className = 'pop';
+      place(letter, s);
+      letter.box.append(letter.canvas);
+    }
+    // Letters that were only resized get redrawn once the typing stops
+    later = setTimeout(async () => {
+      for (const letter of kept.values()) {
+        if (Math.abs(letter.sharp / sharp - 1) < .08) continue;
+        await tick(); if (mine !== turn) return;
+        letter.canvas = trays.fill(trays.plan(letter.ch, letter.spot, {}), letter.sharp = sharp, 0);
+        place(letter, s);
+        letter.box.replaceChildren(letter.canvas);
+      }
+    }, 1100);
+  }
+
+  if (!trays) tray.hidden = true;
+  else {
+    const near = async () => { await trays.load(); fitTray(); const last = { kinds: [], dips: 0 }; for (let i = 0; i < word.length; i++) if (word[i] !== ' ') { await idle(); if (awake) return; trays.plan(word[i], i, last); } };
+    const wakeTray = () => { if (!awake) { awake = true; layTray().catch(() => { tray.hidden = true; }); } };
+    if ('IntersectionObserver' in window) {
+      const once = (run, opts) => { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); run(); } }, opts); io.observe(tray); };
+      once(() => near().catch(() => {}), { rootMargin: '900px 0px' });
+      once(wakeTray, { rootMargin: '0px 0px -15% 0px' });
+    } else wakeTray();
+    let wide = innerWidth, wait = 0;
+    addEventListener('resize', () => { if (innerWidth === wide || !awake) return; wide = innerWidth; clearTimeout(wait); wait = setTimeout(layTray, 150); });
   }
   const input = $('#spell');
   input.addEventListener('input', () => { const w = clean(input.value); drawTray(w || 'YOU'); });
@@ -399,5 +457,4 @@
   drawMenu();
   drawMessage();
   drawTray(clean(input.value) || 'PARTY');
-  if (document.fonts && document.fonts.load) document.fonts.load('900 300px Archivo').then(() => drawTray(shown));
 })();

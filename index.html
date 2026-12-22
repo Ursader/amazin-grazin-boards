@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/ysabeau-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=5">
+<link rel="stylesheet" href="assets/site.css?v=6">
 <script>document.documentElement.className='js'</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"Amazin Grazin Boards","legalName":"Amazin Grazin Boards LLC","slogan":"Good things come in small bites","address":{"@type":"PostalAddress","addressLocality":"Newcastle","addressRegion":"OK","postalCode":"73065","addressCountry":"US"},"sameAs":["https://www.facebook.com/profile.php?id=61590153669429"],"telephone":"+1-405-476-5526","url":"https://ursader.github.io/amazin-grazin-boards/","image":"https://ursader.github.io/amazin-grazin-boards/assets/img/share.jpg","priceRange":"$10-$215","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},"makesOffer":[{"@type":"Offer","price":"65","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Small charcuterie board, 11 inch"}},{"@type":"Offer","price":"95","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Medium charcuterie board, 13 inch"}},{"@type":"Offer","price":"135","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Large charcuterie board, 14 x 11 inch"}},{"@type":"Offer","price":"215","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"X-Large charcuterie board"}},{"@type":"Offer","price":"10","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Individual charcuterie cup"}},{"@type":"Offer","price":"15","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Personal snack box, 7 x 5 inch"}}]}
@@ -175,12 +175,12 @@
     <div class="pitch">
       <h2 id="letters-h">Letter boards</h2>
       <div>
-        <p>Letter-shaped trays, filled the same way as a board. Spell a name, an age or a short word.</p>
+        <p>Letter-shaped trays, filled the same way as a board. Spell a name, an age or a short word, and see how it might look.</p>
         <p>There&rsquo;s no set price, so Casey will quote yours.</p>
       </div>
     </div>
     <div class="js-only">
-      <svg id="tray" role="img" aria-label="Letter board preview: PARTY" viewBox="0 0 1100 270" preserveAspectRatio="xMidYMid meet"></svg>
+      <div id="tray" role="img" aria-label="Letter board preview: PARTY"></div>
       <form class="speller" id="speller">
         <p><label for="spell">Try your word, up to 8 letters</label><input id="spell" type="text" value="PARTY" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done"></p>
         <button class="btn" type="submit">Add this to order</button>
@@ -334,6 +334,7 @@
   <button type="button" id="v-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
 </dialog>
 
-<script src="assets/site.js?v=5" defer onerror="document.documentElement.className=''"></script>
+<script src="assets/letters.js?v=6" defer></script>
+<script src="assets/site.js?v=6" defer onerror="document.documentElement.className=''"></script>
 </body>
 </html>
