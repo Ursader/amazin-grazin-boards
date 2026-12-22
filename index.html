@@ -2,377 +2,315 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amazin Grazin Boards | Handcrafted Charcuterie in Oklahoma</title>
-<meta name="description" content="Handcrafted charcuterie boards, snack boxes, charcuterie cups and grazing tables made with seasonal ingredients. Call or text Casey at (405) 476-5526 to order.">
-<meta property="og:title" content="Amazin Grazin Boards">
-<meta property="og:description" content="Handcrafted charcuterie boards, cups, snack boxes and grazing tables for every occasion.">
-<meta property="og:image" content="img/gallery/img_7569.jpg">
-<meta name="theme-color" content="#2f3a2b">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --cream:#faf6ef; --paper:#f3ece0; --ink:#1f241c; --muted:#5d6457;
-  --olive:#2f3a2b; --sage:#7d8f69; --berry:#a3324a; --gold:#c9943d;
-  --radius:18px; --shadow:0 10px 30px rgba(31,36,28,.12);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;letter-spacing:-.01em}
-.wrap{width:min(1180px,92vw);margin-inline:auto}
-.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--berry)}
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .2s,color .2s;cursor:pointer;font-size:1rem}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--berry);color:#fff}
-.btn-primary:hover{background:#8a2a3e}
-.btn-ghost{border-color:currentColor;background:transparent}
-.btn-light{background:#fff;color:var(--olive)}
-
-/* nav */
-header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(31,36,28,.08)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.35rem;text-decoration:none;display:flex;align-items:center;gap:.55rem}
-.logo span{color:var(--berry);font-style:italic;font-weight:600}
-.logo-mark{width:36px;height:36px;border-radius:50%;background:var(--olive);color:var(--cream);display:grid;place-items:center;font-size:1rem;font-style:italic}
-.nav ul{display:flex;gap:2rem;list-style:none;align-items:center}
-.nav ul a{text-decoration:none;font-weight:500;font-size:.95rem}
-.nav ul a:not(.btn):hover{color:var(--berry)}
-.nav .btn{padding:.6rem 1.15rem;font-size:.9rem}
-.menu-toggle{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
-
-/* hero */
-.hero{padding:4.5rem 0 5rem}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:3.5rem;align-items:center}
-.hero h1{font-size:clamp(2.6rem,5.5vw,4.6rem);margin:.8rem 0 1.25rem}
-.hero h1 em{color:var(--berry)}
-.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:34rem}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
-.hero-meta{display:flex;gap:2rem;margin-top:2.5rem;flex-wrap:wrap}
-.hero-meta div{font-size:.9rem;color:var(--muted)}
-.hero-meta strong{display:block;font-family:Fraunces,serif;font-size:1.6rem;color:var(--ink)}
-.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:220px 220px;gap:14px}
-.collage img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
-.collage img:first-child{grid-row:span 2}
-
-/* features */
-.strip{background:var(--olive);color:var(--cream);padding:3rem 0}
-.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
-.strip h3{font-size:1.15rem;margin-bottom:.35rem;color:#fff}
-.strip p{font-size:.92rem;opacity:.8}
-.strip .ic{font-size:1.6rem;margin-bottom:.6rem}
-
-section.block{padding:6rem 0}
-.head{max-width:40rem;margin-bottom:3rem}
-.head h2{font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 .8rem}
-.head p{color:var(--muted);font-size:1.05rem}
-
-/* menu */
-.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem}
-.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(31,36,28,.06);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.card-img{aspect-ratio:4/3;overflow:hidden;position:relative}
-.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.card:hover .card-img img{transform:scale(1.05)}
-.badge{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);padding:.3rem .75rem;border-radius:999px;font-size:.78rem;font-weight:600}
-.card-body{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
-.card-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
-.card h3{font-size:1.3rem}
-.price{font-family:Fraunces,serif;font-weight:700;font-size:1.35rem;color:var(--berry);white-space:nowrap}
-.card p{color:var(--muted);font-size:.94rem}
-.card ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.4rem}
-.card li{background:var(--paper);font-size:.78rem;padding:.25rem .65rem;border-radius:999px}
-.card .order{margin-top:.6rem;font-weight:600;color:var(--olive);font-size:.92rem;text-decoration:none}
-.card .order:hover{color:var(--berry)}
-.note{margin-top:2rem;font-size:.88rem;color:var(--muted);text-align:center}
-
-/* events */
-.events{background:var(--paper)}
-.events-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
-.events img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
-.events ul{list-style:none;margin:1.5rem 0 2rem;display:grid;gap:.8rem}
-.events li{display:flex;gap:.75rem;align-items:flex-start}
-.events li::before{content:"✦";color:var(--gold)}
-
-/* gallery */
-.gallery{columns:4 240px;column-gap:14px}
-.gallery button{all:unset;display:block;margin-bottom:14px;border-radius:14px;overflow:hidden;cursor:zoom-in;break-inside:avoid}
-.gallery img{width:100%;transition:transform .4s,filter .3s}
-.gallery button:hover img{transform:scale(1.04);filter:brightness(1.05)}
-.gallery button:focus-visible{outline:3px solid var(--berry);outline-offset:2px}
-.lightbox{position:fixed;inset:0;background:rgba(15,18,13,.92);display:none;place-items:center;z-index:100;padding:2rem}
-.lightbox.open{display:grid}
-.lightbox img{max-height:88vh;max-width:92vw;border-radius:12px}
-.lb-btn{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:52px;height:52px;border-radius:50%;font-size:1.5rem;cursor:pointer}
-.lb-btn:hover{background:rgba(255,255,255,.25)}
-.lb-close{top:20px;right:20px}.lb-prev{left:20px;top:50%}.lb-next{right:20px;top:50%}
-
-/* contact */
-.contact{background:var(--olive);color:var(--cream)}
-.contact .eyebrow{color:var(--gold)}
-.contact .head p{color:rgba(250,246,239,.75)}
-.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:4rem}
-.info{display:grid;gap:1.5rem;align-content:start}
-.info-item{display:flex;gap:1rem;align-items:flex-start}
-.info-item .ic{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;font-size:1.2rem;flex-shrink:0}
-.info-item small{display:block;opacity:.65;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
-.info-item a,.info-item strong{font-size:1.15rem;font-weight:600;text-decoration:none}
-form{background:var(--cream);color:var(--ink);border-radius:var(--radius);padding:2.2rem;display:grid;gap:1rem;grid-template-columns:1fr 1fr}
-form h3{grid-column:1/-1;font-size:1.5rem}
-form label{display:grid;gap:.35rem;font-size:.85rem;font-weight:600}
-form .full{grid-column:1/-1}
-input,select,textarea{font:inherit;padding:.75rem .9rem;border:1.5px solid #ddd5c7;border-radius:10px;background:#fff;color:var(--ink)}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 3px rgba(125,143,105,.2)}
-textarea{min-height:110px;resize:vertical}
-form .btn{grid-column:1/-1;justify-content:center}
-form .hint{grid-column:1/-1;font-size:.8rem;color:var(--muted);text-align:center}
-
-footer{background:#1a2017;color:rgba(250,246,239,.7);padding:2.5rem 0;font-size:.88rem}
-.foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
-footer .logo{color:var(--cream);font-size:1.15rem}
-
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-
-@media (max-width:960px){
-  .hero-grid,.events-grid,.contact-grid{grid-template-columns:1fr;gap:2.5rem}
-  .menu-grid{grid-template-columns:repeat(2,1fr)}
-  .strip-grid{grid-template-columns:repeat(2,1fr)}
-  .collage{grid-template-rows:180px 180px}
-}
-@media (max-width:720px){
-  .menu-toggle{display:block}
-  .nav ul{position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--cream);padding:1.5rem;gap:1.2rem;border-bottom:1px solid rgba(31,36,28,.1);display:none}
-  .nav ul.open{display:flex}
-  .menu-grid{grid-template-columns:1fr}
-  form{grid-template-columns:1fr;padding:1.5rem}
-  section.block{padding:4.5rem 0}
-  .hero{padding:2.5rem 0 4rem}
-  .strip-grid{grid-template-columns:1fr 1fr;gap:1.5rem}
-}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amazing Grazin Boards: charcuterie boards, cups and grazing tables</title>
+<meta name="description" content="Charcuterie boards from $65, cups at $10, snack boxes, letter boards and full grazing tables, made by hand by Casey McClain. Call or text (405) 476-5526.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amazing Grazin Boards">
+<meta property="og:description" content="Charcuterie boards, cups, letter boards and grazing tables, made by hand by Casey McClain.">
+<meta property="og:url" content="https://ursader.github.io/amazin-grazin-boards/">
+<meta property="og:image" content="https://ursader.github.io/amazin-grazin-boards/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A rainbow fruit and vegetable board behind the round black Amazing Grazin Boards label">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Amazing Grazin Boards","legalName":"Amazing Grazin Boards LLC","telephone":"+1-405-476-5526","url":"https://ursader.github.io/amazin-grazin-boards/","image":"https://ursader.github.io/amazin-grazin-boards/assets/img/share.jpg","priceRange":"$10-$215","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},"makesOffer":[{"@type":"Offer","price":"65","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Small charcuterie board, 11 inch"}},{"@type":"Offer","price":"95","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Medium charcuterie board, 13 inch"}},{"@type":"Offer","price":"135","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Large charcuterie board, 14 x 11 inch"}},{"@type":"Offer","price":"215","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"X-Large charcuterie board"}},{"@type":"Offer","price":"10","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Individual charcuterie cup"}},{"@type":"Offer","price":"15","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"Personal snack box, 7 x 5 inch"}}]}
+</script>
 </head>
 <body>
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+<symbol id="word" viewBox="236 40 1260 662"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g><path d="M302 536C350 420 425 215 462 60C466 190 478 340 516 486"/><path d="M418 352C372 292 296 222 262 236C228 254 306 326 392 336C446 342 506 326 538 314"/><path d="M538 302C544 318 546 338 546 356C550 326 562 300 578 300C590 302 586 334 586 356C590 328 602 302 618 302C630 304 624 336 632 352C640 360 652 350 662 336"/><path d="M724 308C704 292 670 302 664 332C660 356 680 364 698 350C712 338 720 322 726 306C722 326 722 346 732 356C740 360 750 344 760 326"/><path d="M756 312C776 310 796 310 812 308C798 328 778 348 762 364C782 362 806 368 822 366C836 362 842 340 846 312C842 330 842 346 850 356C860 362 874 344 884 322"/><path d="M839 240L843 246"/><path d="M886 306C890 324 890 342 888 360C894 334 908 306 922 306C936 308 928 340 940 354C964 366 1026 356 1050 322"/><path d="M1030 414C1046 384 1058 342 1046 314C1030 276 978 280 954 326C922 390 906 482 924 560C940 626 976 650 1008 632C1044 606 1060 550 1066 478"/><path d="M972 494C1002 488 1044 480 1084 476"/><path d="M1066 478C1058 548 1054 620 1062 686"/><path d="M1098 482C1104 502 1104 522 1102 542C1106 514 1118 490 1142 486"/><path d="M1204 490C1186 474 1154 484 1148 512C1146 536 1164 544 1180 532C1194 520 1202 506 1206 488C1202 508 1202 526 1212 536C1220 540 1228 526 1236 510"/><path d="M1230 494C1248 492 1266 492 1280 490C1268 510 1250 530 1236 544C1254 542 1272 546 1288 544C1300 540 1304 520 1308 492C1304 510 1304 528 1312 536C1320 540 1332 524 1340 504"/><path d="M1298 428L1302 434"/><path d="M1340 488C1344 504 1344 522 1342 540C1348 514 1360 488 1374 488C1386 492 1380 516 1392 528C1410 540 1450 520 1480 510"/></g></g></symbol>
+<symbol id="label" viewBox="0 0 1000 1000"><circle cx="500" cy="500" r="500" fill="#17100f"/><path d="M619 85A432 432 0 0 1 619 915" fill="none" stroke="#8f7a6c" stroke-width="3" opacity=".7"/><path d="M500 909L464 911L428 909L392 903L357 893L324 878L292 860L263 838L237 814L213 787L192 759L172 729L155 699L139 668L125 636L113 604L102 570L94 536L89 500L88 464L90 428L96 392L107 357L122 324L141 293L163 264L188 238L214 214L242 193L271 173L301 155L332 139L363 124L396 112L430 101L464 93L500 88L536 86L572 89" fill="none" stroke="#7d6656" stroke-width="5"/><g fill="#a38c78"><path transform="translate(486 911) rotate(151)" d="M0 0C20 -12 51 -12 68 0C51 12 20 12 0 0" opacity=".72"/> <path transform="translate(425 909) rotate(221)" d="M0 0C23 -13 58 -13 78 0C58 13 23 13 0 0"/> <path transform="translate(365 896) rotate(170)" d="M0 0C29 -16 72 -16 96 0C72 16 29 16 0 0"/> <path transform="translate(310 871) rotate(233)" d="M0 0C23 -13 58 -13 77 0C58 13 23 13 0 0" opacity=".72"/> <path transform="translate(260 835) rotate(176)" d="M0 0C30 -17 76 -17 101 0C76 17 30 17 0 0"/> <path transform="translate(218 792) rotate(255)" d="M0 0C26 -15 65 -15 86 0C65 15 26 15 0 0"/> <path transform="translate(182 745) rotate(206)" d="M0 0C23 -13 57 -13 76 0C57 13 23 13 0 0" opacity=".72"/> <path transform="translate(152 694) rotate(273)" d="M0 0C27 -15 66 -15 89 0C66 15 27 15 0 0"/> <path transform="translate(127 642) rotate(209)" d="M0 0C28 -16 71 -16 94 0C71 16 28 16 0 0"/> <path transform="translate(107 586) rotate(286)" d="M0 0C28 -16 70 -16 93 0C70 16 28 16 0 0" opacity=".72"/> <path transform="translate(93 528) rotate(239)" d="M0 0C24 -13 60 -13 79 0C60 13 24 13 0 0"/> <path transform="translate(88 468) rotate(306)" d="M0 0C31 -18 78 -18 104 0C78 18 31 18 0 0"/> <path transform="translate(93 408) rotate(257)" d="M0 0C25 -14 63 -14 84 0C63 14 25 14 0 0" opacity=".72"/> <path transform="translate(111 349) rotate(322)" d="M0 0C27 -15 68 -15 90 0C68 15 27 15 0 0"/> <path transform="translate(139 295) rotate(259)" d="M0 0C28 -16 69 -16 92 0C69 16 28 16 0 0"/> <path transform="translate(177 248) rotate(349)" d="M0 0C24 -14 61 -14 81 0C61 14 24 14 0 0" opacity=".72"/> <path transform="translate(222 208) rotate(279)" d="M0 0C26 -15 66 -15 88 0C66 15 26 15 0 0"/> <path transform="translate(270 174) rotate(365)" d="M0 0C23 -13 57 -13 76 0C57 13 23 13 0 0"/> <path transform="translate(321 145) rotate(307)" d="M0 0C27 -15 68 -15 91 0C68 15 27 15 0 0" opacity=".72"/> <path transform="translate(374 120) rotate(371)" d="M0 0C27 -16 69 -16 92 0C69 16 27 16 0 0"/> <path transform="translate(430 101) rotate(313)" d="M0 0C30 -17 74 -17 99 0C74 17 30 17 0 0"/> <path transform="translate(489 89) rotate(397)" d="M0 0C25 -14 61 -14 82 0C61 14 25 14 0 0" opacity=".72"/> <path transform="translate(549 87) rotate(339)" d="M0 0C16 -9 40 -9 54 0C40 9 16 9 0 0"/></g><g fill="#8a3345"><circle cx="414" cy="861" r="10"/> <circle cx="214" cy="858" r="12"/> <circle cx="185" cy="655" r="11"/> <circle cx="53" cy="508" r="11"/> <circle cx="162" cy="348" r="10"/> <circle cx="206" cy="157" r="10"/> <circle cx="405" cy="154" r="10"/></g><g transform="translate(112 200) scale(.54)" fill="none" stroke="#f3d9c6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><g><path d="M302 536C350 420 425 215 462 60C466 190 478 340 516 486"/><path d="M418 352C372 292 296 222 262 236C228 254 306 326 392 336C446 342 506 326 538 314"/><path d="M538 302C544 318 546 338 546 356C550 326 562 300 578 300C590 302 586 334 586 356C590 328 602 302 618 302C630 304 624 336 632 352C640 360 652 350 662 336"/><path d="M724 308C704 292 670 302 664 332C660 356 680 364 698 350C712 338 720 322 726 306C722 326 722 346 732 356C740 360 750 344 760 326"/><path d="M756 312C776 310 796 310 812 308C798 328 778 348 762 364C782 362 806 368 822 366C836 362 842 340 846 312C842 330 842 346 850 356C860 362 874 344 884 322"/><path d="M839 240L843 246"/><path d="M886 306C890 324 890 342 888 360C894 334 908 306 922 306C936 308 928 340 940 354C964 366 1026 356 1050 322"/><path d="M1030 414C1046 384 1058 342 1046 314C1030 276 978 280 954 326C922 390 906 482 924 560C940 626 976 650 1008 632C1044 606 1060 550 1066 478"/><path d="M972 494C1002 488 1044 480 1084 476"/><path d="M1066 478C1058 548 1054 620 1062 686"/><path d="M1098 482C1104 502 1104 522 1102 542C1106 514 1118 490 1142 486"/><path d="M1204 490C1186 474 1154 484 1148 512C1146 536 1164 544 1180 532C1194 520 1202 506 1206 488C1202 508 1202 526 1212 536C1220 540 1228 526 1236 510"/><path d="M1230 494C1248 492 1266 492 1280 490C1268 510 1250 530 1236 544C1254 542 1272 546 1288 544C1300 540 1304 520 1308 492C1304 510 1304 528 1312 536C1320 540 1332 524 1340 504"/><path d="M1298 428L1302 434"/><path d="M1340 488C1344 504 1344 522 1342 540C1348 514 1360 488 1374 488C1386 492 1380 516 1392 528C1410 540 1450 520 1480 510"/></g></g><text x="632" y="672" text-anchor="middle" fill="#d9c3b3" font-size="58" letter-spacing="9" style="font-weight:300;font-stretch:112%">Boards</text><path d="M432 653h54M778 653h54" stroke="#d9c3b3" stroke-width="3"/><g fill="none" stroke="#b7a192" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(518 706) scale(.9)"><path d="M146 96V50c0-12 9-13 9-24V4h16v22c0 11 9 12 9 24v46M155 14h16M146 62h34"/><path d="M52 18h38c4 28-4 44-19 44S48 46 52 18zM71 62v34M58 36h27"/><ellipse cx="126" cy="126" rx="112" ry="30"/><path d="M16 132c8 22 56 34 110 34s102-12 110-34"/><circle cx="66" cy="112" r="15"/><circle cx="92" cy="104" r="15"/><circle cx="80" cy="126" r="13"/><path d="M112 126c-4-16 8-30 24-30s28 14 24 30c-10 8-38 8-48 0zM124 118c2-8 20-8 24 0M130 108c4-4 10-4 14 0"/><path d="M172 118l30-14 12 14-30 12zM180 114l12 12M190 109l12 12"/></g></symbol>
+</svg>
 
-<header>
-  <nav class="wrap nav" aria-label="Main">
-    <a href="#top" class="logo"><span class="logo-mark">ag</span>Amazin <span>Grazin</span></a>
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-    <ul>
-      <li><a href="#menu">Menu</a></li>
-      <li><a href="#events">Events</a></li>
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a class="btn btn-primary" href="tel:+14054765526">Call (405) 476-5526</a></li>
-    </ul>
-  </nav>
+<a class="skip" href="#boards">Skip to the menu</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="Amazing Grazin Boards, back to top"><svg aria-hidden="true" viewBox="0 0 1260 662"><use href="#word"/></svg></a>
+  <a class="call" href="tel:+14054765526">(405) 476-5526</a>
 </header>
+<nav class="nav" aria-label="Sections">
+  <a class="brand" href="#top" aria-label="Amazing Grazin Boards, back to top"><svg aria-hidden="true" viewBox="0 0 1260 662"><use href="#word"/></svg></a>
+  <div class="links">
+    <a href="#boards">Menu</a>
+    <a href="#letters">Letters</a>
+    <a href="#tables">Tables</a>
+    <a href="#photos">Photos</a>
+    <a class="phone" href="tel:+14054765526">(405) 476-5526</a>
+    <a class="order-link" href="#order">Order<span class="count" data-count hidden>0</span></a>
+  </div>
+</nav>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="reveal">
-        <span class="eyebrow">Handcrafted charcuterie · Oklahoma</span>
-        <h1>Boards worth <em>gathering</em> around.</h1>
-        <p class="lead">Seasonal cheeses, cured meats, fresh fruit and all the little extras, arranged by hand into edible centerpieces for birthdays, showers, office lunches and everything in between.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="#menu">See the menu</a>
-          <a class="btn btn-ghost" href="#contact">Plan an event</a>
-        </div>
-        <div class="hero-meta">
-          <div><strong>From $10</strong>per charcuterie cup</div>
-          <div><strong>2–20+</strong>guests per board</div>
-          <div><strong>Custom</strong>numbers, letters &amp; tables</div>
-        </div>
+<main>
+
+<section class="hero" aria-label="Welcome">
+  <div class="spread">
+    <picture>
+      <source media="(max-width: 720px)" srcset="assets/img/hero-tall-800.webp 800w, assets/img/hero-tall-1200.webp 1200w" sizes="100vw" width="1200" height="1749">
+      <img src="assets/img/hero-wide-1600.webp" srcset="assets/img/hero-wide-1100.webp 1100w, assets/img/hero-wide-1600.webp 1600w, assets/img/hero-wide-2400.webp 2400w" sizes="100vw" width="2400" height="1629" fetchpriority="high" alt="A grazing board laid out as a rainbow: figs, berries and purple cauliflower, then pineapple and peppers, then cucumber, grapes and snap peas, around bowls of dip">
+    </picture>
+    <span class="twine across"></span><span class="twine down"></span>
+    <svg class="label" viewBox="0 0 1000 1000" role="img" aria-label="Amazing Grazin Boards"><use href="#label"/></svg>
+  </div>
+  <div class="intro wrap">
+    <h1>Handmade charcuterie boards, cups and grazing tables</h1>
+    <div>
+      <p>Casey McClain fills each one with premium cheeses, cured meats, seasonal fruit, nuts and spreads. Boards start at $65 and cups are $10 each.</p>
+      <p class="actions"><a class="btn" href="#boards">See the menu</a> <a class="btn line" href="#order">Start an order</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="finder" id="boards" aria-labelledby="finder-h">
+  <div class="wrap">
+    <h2 id="finder-h">How many people are you feeding?</h2>
+    <div class="dial">
+      <div class="num">
+        <button type="button" data-step="-1" aria-label="One fewer person">&minus;</button>
+        <output id="guests-out" for="guests">8</output>
+        <button type="button" data-step="1" aria-label="One more person">+</button>
       </div>
-      <div class="collage reveal">
-        <img src="img/gallery/img_7601.jpg" alt="Number-shaped charcuterie boards filled with fruit, cheese, meats and vegetables">
-        <img src="img/gallery/img_7226.jpg" alt="Individual charcuterie cups with crackers, salami, strawberries and pickles">
-        <img src="img/gallery/img_7569.jpg" alt="Full grazing table spread for a corporate event">
+      <input type="range" id="guests" min="1" max="60" value="8" aria-label="Number of people">
+      <div class="scale" aria-hidden="true"><span>1</span><span>20</span><span>40</span><span>60</span></div>
+    </div>
+    <div class="answer">
+      <div aria-live="polite">
+        <p class="pick" id="pick">A Large board, $135</p>
+        <p id="pick-why">It serves 8 to 10, which works out to about $17 a person.</p>
+        <p id="pick-alt">Prefer individual servings? 10 cups, the minimum order, come to $100.</p>
+      </div>
+      <button type="button" class="btn" id="pick-add">Add to my order</button>
+    </div>
+  </div>
+</section>
+
+<section class="menu wrap" aria-labelledby="menu-h">
+  <h2 id="menu-h">The menu</h2>
+  <p class="lede">Every board is arranged by hand on a palm-leaf tray, so yours will look a little different from the photo and change with the season.</p>
+
+  <div class="items">
+    <article class="item" data-item="small">
+      <img src="assets/img/m-small-600.webp" srcset="assets/img/m-small-400.webp 400w, assets/img/m-small-600.webp 600w" sizes="(max-width: 720px) 40vw, 24vw" width="600" height="610" loading="lazy" alt="Small square board with blue cheese, salami, watermelon, pineapple, pears, honey and breadsticks">
+      <div class="body">
+        <h3>Small board <span>11 inch</span></h3>
+        <p class="facts"><b>$65</b> Serves 2 to 4</p>
+        <p class="what">1 or 2 cheeses, 1 or 2 cured meats, fresh fruit and nuts, with a sleeve of crackers and spreads.</p>
+        <button type="button" class="btn small" data-add="small">Add to my order</button>
+      </div>
+    </article>
+    <article class="item" data-item="medium">
+      <img src="assets/img/m-medium-480.webp" srcset="assets/img/m-medium-480.webp 480w, assets/img/m-medium-960.webp 960w" sizes="(max-width: 720px) 40vw, 24vw" width="960" height="992" loading="lazy" alt="Round board packed with folded salami, brie, grapes, raspberries, apricots, nuts and little jars of honey and jam">
+      <div class="body">
+        <h3>Medium board <span>13 inch</span></h3>
+        <p class="facts"><b>$95</b> Serves 4 to 6</p>
+        <p class="what">2 or 3 cheeses, 2 or 3 cured meats, fresh fruit and nuts, with crackers and jams.</p>
+        <button type="button" class="btn small" data-add="medium">Add to my order</button>
+      </div>
+    </article>
+    <article class="item" data-item="large">
+      <img src="assets/img/m-large-480.webp" srcset="assets/img/m-large-480.webp 480w, assets/img/m-large-960.webp 960w" sizes="(max-width: 720px) 40vw, 24vw" width="960" height="1211" loading="lazy" alt="Long board with figs, tangerines, blue cheese, prosciutto, walnuts, grapes and sage leaves">
+      <div class="body">
+        <h3>Large board <span>14 x 11 inch</span></h3>
+        <p class="facts"><b>$135</b> Serves 8 to 10</p>
+        <p class="what">3 or 4 cheeses, 3 or 4 cured meats, fresh fruit and nuts, with crackers, jams and spreads.</p>
+        <button type="button" class="btn small" data-add="large">Add to my order</button>
+      </div>
+    </article>
+    <article class="item" data-item="xl">
+      <img src="assets/img/m-xl-520.webp" srcset="assets/img/m-xl-520.webp 520w" sizes="(max-width: 720px) 40vw, 24vw" width="520" height="376" loading="lazy" alt="Extra-large board with three salami roses, brie, sliced cheeses, grapes, strawberries and chocolate pretzels">
+      <div class="body">
+        <h3>X-Large board</h3>
+        <p class="facts"><b>$215</b> Serves 12 to 20</p>
+        <p class="what">3 or 4 cheeses, 3 cured meats, fresh fruit and nuts, with crackers, jams and spreads.</p>
+        <button type="button" class="btn small" data-add="xl">Add to my order</button>
+      </div>
+    </article>
+
+    <article class="item wide" data-item="cups">
+      <img src="assets/img/m-cups-1024.webp" srcset="assets/img/m-cups-480.webp 480w, assets/img/m-cups-1024.webp 1024w" sizes="(max-width: 720px) 40vw, 30vw" width="1024" height="1024" loading="lazy" alt="Eight kraft-paper cups filled with skewers of strawberry, salami, olive and basil, each with a tall cracker">
+      <div class="body">
+        <h3>Charcuterie cups <span>12 oz</span></h3>
+        <p class="facts"><b>$10</b> each, 10 or more</p>
+        <p class="what">Usually three cheeses, a cured meat skewer, a fruit skewer, nuts, wrapped crackers and something sweet. You can change any of it.</p>
+        <button type="button" class="btn small" data-add="cups">Add 10 to my order</button>
+      </div>
+    </article>
+    <article class="item wide" data-item="boxes">
+      <img src="assets/img/p-boxes-960.webp" srcset="assets/img/p-boxes-480.webp 480w, assets/img/p-boxes-960.webp 960w" sizes="(max-width: 720px) 40vw, 30vw" width="960" height="1075" loading="lazy" alt="Two clear snack boxes tied with twine, holding grapes, a salami rose, brie, apricots and pickles">
+      <div class="body">
+        <h3>Snack boxes <span>7 x 5 inch</span></h3>
+        <p class="facts"><b>$15</b> Serves 1</p>
+        <p class="what">Two cheeses, two cured meats, fruit, nuts and a few extras, boxed up for one person.</p>
+        <button type="button" class="btn small" data-add="boxes">Add to my order</button>
+      </div>
+    </article>
+  </div>
+
+  <p class="allergy"><b>Nothing here is allergen-free.</b> Boards, cups and boxes contain nuts and dairy. Tell Casey about any allergy before you order.</p>
+</section>
+
+<section class="letters" id="letters" aria-labelledby="letters-h">
+  <div class="wrap">
+    <h2 id="letters-h">Say it in salami, berries and cheese</h2>
+    <p class="lede">Casey also fills letter-shaped trays. Type a name, a number or a short word to picture yours.</p>
+    <div class="tray"><svg id="tray" role="img" aria-label="Letter board preview: PARTY" viewBox="0 0 1100 270" preserveAspectRatio="xMidYMid meet"></svg></div>
+    <form class="speller" id="speller">
+      <label for="spell">Your word</label>
+      <input id="spell" type="text" value="PARTY" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done">
+      <button class="btn" type="submit">Add to my order</button>
+      <p class="hint">Up to 8 letters. This is only a sketch. Letter boards have no set price, so Casey will quote yours.</p>
+    </form>
+    <div class="proof">
+      <figure>
+        <img src="assets/img/one-960.webp" srcset="assets/img/one-480.webp 480w, assets/img/one-960.webp 960w, assets/img/one-1600.webp 1600w" sizes="(max-width: 720px) 92vw, 55vw" width="1600" height="1032" loading="lazy" alt="The word ONE in white letter trays filled with fruit, vegetables, cheese, salami and dips">
+        <figcaption>A real one, spelling ONE</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/baby-960.webp" srcset="assets/img/baby-480.webp 480w, assets/img/baby-960.webp 960w" sizes="(max-width: 720px) 92vw, 38vw" width="1600" height="1175" loading="lazy" alt="Letter trays spelling BABY on a red checked tablecloth, filled with berries, cheese, prosciutto and walnuts">
+        <figcaption>And BABY, on a picnic table</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="tables" id="tables" aria-labelledby="tables-h">
+  <img class="wide-shot" src="assets/img/g-7522-1600.webp" srcset="assets/img/g-7522-960.webp 960w, assets/img/g-7522-1600.webp 1600w, assets/img/g-7522-2000.webp 2000w" sizes="100vw" width="2000" height="1350" loading="lazy" alt="A black-draped grazing table with sliders on a raised board, a basket of cut fruit, cheese boards, flowers and dessert stands">
+  <div class="wrap">
+    <div class="pitch">
+      <h2 id="tables-h">Feeding the whole room? Casey sets the table.</h2>
+      <div>
+        <p>For bigger events you can have a full spread: large boards with sliders, vegetables and dip, fruit baskets, bread and dessert stands, all laid out ready to graze.</p>
+        <p>Send the date, the place and a head count, and Casey will work out a quote.</p>
+        <button type="button" class="btn light" data-add="table">Add a grazing table to my order</button>
       </div>
     </div>
-  </section>
-
-  <section class="strip">
-    <div class="wrap strip-grid">
-      <div class="reveal"><div class="ic">🧀</div><h3>Premium picks</h3><p>Hand-selected cheeses and cured meats in every build.</p></div>
-      <div class="reveal"><div class="ic">🍓</div><h3>Seasonal &amp; fresh</h3><p>Fruit, veggies and spreads chosen for what's best right now.</p></div>
-      <div class="reveal"><div class="ic">✨</div><h3>Fully custom</h3><p>Themes, colors, shapes and numbers to match your party.</p></div>
-      <div class="reveal"><div class="ic">📞</div><h3>Personal service</h3><p>Order directly with Casey, no call centers.</p></div>
+    <div class="row">
+      <figure><img src="assets/img/g-7569-960.webp" srcset="assets/img/g-7569-480.webp 480w, assets/img/g-7569-960.webp 960w" sizes="(max-width: 720px) 78vw, 36vw" width="960" height="562" loading="lazy" alt="Long blue table with two large boards, a tower of sliders and a basket of tortilla chips"><figcaption>Sliders, chips and salsa beside two big boards</figcaption></figure>
+      <figure><img src="assets/img/g-7528-960.webp" srcset="assets/img/g-7528-480.webp 480w, assets/img/g-7528-960.webp 960w" sizes="(max-width: 720px) 60vw, 20vw" width="960" height="1216" loading="lazy" alt="Three-tier stand of brownies, cookies and madeleines above a board of grapes, berries and macarons"><figcaption>Brownies and cookies over a fruit board</figcaption></figure>
+      <figure><img src="assets/img/g-7500-960.webp" srcset="assets/img/g-7500-480.webp 480w, assets/img/g-7500-960.webp 960w" sizes="(max-width: 720px) 60vw, 20vw" width="960" height="1280" loading="lazy" alt="White table with pineapple and fig board, sliced baguette, honey, eucalyptus and a long cheese board"><figcaption>Fruit, baguette and honey</figcaption></figure>
+      <figure><img src="assets/img/g-7636-960.webp" srcset="assets/img/g-7636-480.webp 480w, assets/img/g-7636-960.webp 960w" sizes="(max-width: 720px) 60vw, 20vw" width="960" height="1280" loading="lazy" alt="Two platters of whipped cheese topped with tomato and balsamic, above sliced baguette and crackers"><figcaption>Whipped cheese and tomato with toasts</figcaption></figure>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="block" id="menu">
-    <div class="wrap">
-      <div class="head reveal">
-        <span class="eyebrow">The menu</span>
-        <h2>Something for every size of get-together</h2>
-        <p>From a single snack box to an extra-large board for twenty, every piece is built to order with seasonal ingredients.</p>
-      </div>
-      <div class="menu-grid">
-        <article class="card reveal">
-          <div class="card-img"><img src="img/products/cups.jpg" alt="Individual charcuterie cups" loading="lazy"><span class="badge">Min. 10</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>Charcuterie Cups</h3><span class="price">$10</span></div>
-            <p>12 oz cups that are completely customizable. Typically three cheeses, a cured meat skewer, a fresh fruit skewer, nuts, individually packaged crackers, plus sweets and decor.</p>
-            <ul><li>Individual</li><li>Great for parties</li></ul>
-            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/individual-charcuterie-cups">Order online →</a>
-          </div>
-        </article>
-        <article class="card reveal">
-          <div class="card-img"><img src="img/products/snack-box.jpg" alt="7 by 5 inch personal snack box" loading="lazy"><span class="badge">Serves 1</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>7×5" Snack Box</h3><span class="price">$15</span></div>
-            <p>Two cheeses, two cured meats, fruit, nuts and assorted charcuterie goodies and decor, boxed for one.</p>
-            <ul><li>Personal</li><li>Lunches &amp; gifts</li></ul>
-            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/7x5-personal-snack-boxes">Order online →</a>
-          </div>
-        </article>
-        <article class="card reveal">
-          <div class="card-img"><img src="img/products/small.jpg" alt="11 inch small charcuterie board" loading="lazy"><span class="badge">Serves 2–4</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>11" Small Board</h3><span class="price">$65</span></div>
-            <p>1–2 premium cheeses, 1–2 cured meats, fresh fruit and nuts, with a sleeve of crackers and spreads.</p>
-            <ul><li>Graze on palm</li><li>Date night</li></ul>
-            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/11-small-graze-on-palm-board">Order online →</a>
-          </div>
-        </article>
-        <article class="card reveal">
-          <div class="card-img"><img src="img/products/medium.jpg" alt="13 inch medium round charcuterie board" loading="lazy"><span class="badge">Serves 4–6</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>13" Medium Board</h3><span class="price">$95</span></div>
-            <p>2–3 premium cheeses, 2–3 cured meats, fresh fruit and nuts, with crackers and jams.</p>
-            <ul><li>Graze on palm</li><li>Small gatherings</li></ul>
-            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/13-medium-graze-on-palm-board">Order online →</a>
-          </div>
-        </article>
-        <article class="card reveal">
-          <div class="card-img"><img src="img/products/large.jpg" alt="14 by 11 inch large charcuterie board" loading="lazy"><span class="badge">Serves 8–10</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>14×11 Large Board</h3><span class="price">$135</span></div>
-            <p>3–4 premium cheeses, 3–4 cured meats, fresh fruit and nuts, with crackers, jams and spreads.</p>
-            <ul><li>Graze on palm</li><li>Parties</li></ul>
-            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/14x11-large-graze-on-palm-board">Order online →</a>
-          </div>
-        </article>
-        <article class="card reveal">
-          <div class="card-img"><img src="img/products/xl.jpg" alt="Extra large charcuterie board" loading="lazy"><span class="badge">Serves 12–20</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>X-Large Board</h3><span class="price">$215</span></div>
-            <p>3–4 premium cheeses, 3 cured meats, fresh fruit and nuts, with crackers, jams and spreads: a true showpiece.</p>
-            <ul><li>Graze on palm</li><li>Big celebrations</li></ul>
-            <a class="order" href="https://amazingrazinboardsllc.com/ols/products/x-large-graze-on-palm-board">Order online →</a>
-          </div>
-        </article>
-      </div>
-      <p class="note">⚠️ Our products are <strong>not allergen-free</strong>. Please mention any dietary needs when you order.</p>
+<section class="photos wrap" id="photos" aria-labelledby="photos-h">
+  <div class="photos-head">
+    <h2 id="photos-h">More from Casey&rsquo;s table</h2>
+    <div class="filters" role="group" aria-label="Filter photos">
+      <button type="button" aria-pressed="true" data-filter="all">All</button>
+      <button type="button" aria-pressed="false" data-filter="boards">Boards</button>
+      <button type="button" aria-pressed="false" data-filter="cups">Cups and boxes</button>
+      <button type="button" aria-pressed="false" data-filter="letters">Letters</button>
+      <button type="button" aria-pressed="false" data-filter="tables">Tables</button>
     </div>
-  </section>
+  </div>
+  <div class="grid" id="grid">
+    <button type="button" data-kind="boards" data-full="assets/img/p-large-1600.webp"><img src="assets/img/p-large-480.webp" srcset="assets/img/p-large-480.webp 480w, assets/img/p-large-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Long palm-leaf board with a wheel of brie, honeycomb, prosciutto, macarons and strawberries"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/g-7542-1600.webp"><img src="assets/img/g-7542-480.webp" srcset="assets/img/g-7542-480.webp 480w, assets/img/g-7542-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="648" loading="lazy" alt="Grazing board with white grapes, peaches, a ring of brie, blueberry goat cheese and berries"></button>
+    <button type="button" data-kind="cups" data-full="assets/img/p-cups-1600.webp"><img src="assets/img/p-cups-480.webp" srcset="assets/img/p-cups-480.webp 480w, assets/img/p-cups-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1152" loading="lazy" alt="Two charcuterie cups with strawberries, tomato and pickle skewers, salami and tall crackers"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7528-1600.webp"><img src="assets/img/g-7528-480.webp" srcset="assets/img/g-7528-480.webp 480w, assets/img/g-7528-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1216" loading="lazy" alt="Tiered stand of brownies, cookies and madeleines above a board of grapes, berries and macarons"></button>
+    <button type="button" data-kind="letters" data-full="assets/img/one-1600.webp"><img src="assets/img/one-480.webp" srcset="assets/img/one-480.webp 480w, assets/img/one-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="619" loading="lazy" alt="ONE spelled in letter trays of fruit, vegetables, cheese, salami and dips"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/g-7490-1600.webp"><img src="assets/img/g-7490-480.webp" srcset="assets/img/g-7490-480.webp 480w, assets/img/g-7490-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Rainbow board running from purple berries through yellow pineapple to green grapes, with three dips"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/p-medium-1600.webp"><img src="assets/img/p-medium-480.webp" srcset="assets/img/p-medium-480.webp 480w, assets/img/p-medium-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1024" loading="lazy" alt="Round palm-leaf board with prosciutto, brie, macarons, olives and strawberry skewers"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7541-1600.webp"><img src="assets/img/g-7541-480.webp" srcset="assets/img/g-7541-480.webp 480w, assets/img/g-7541-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="576" loading="lazy" alt="Black-draped table with sliders, a long board and tiered stands"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/g-7403-1600.webp"><img src="assets/img/g-7403-480.webp" srcset="assets/img/g-7403-480.webp 480w, assets/img/g-7403-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1126" loading="lazy" alt="Round tray with green and black grapes, prosciutto ribbons, brie, blackberries and pepperoni"></button>
+    <button type="button" data-kind="cups" data-full="assets/img/p-boxes-1600.webp"><img src="assets/img/p-boxes-480.webp" srcset="assets/img/p-boxes-480.webp 480w, assets/img/p-boxes-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1075" loading="lazy" alt="Two snack boxes tied with twine and finished with the Amazing Grazin Boards label"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7500-1600.webp"><img src="assets/img/g-7500-480.webp" srcset="assets/img/g-7500-480.webp 480w, assets/img/g-7500-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="White table with pineapple, figs, sliced baguette, honey and a long cheese board"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/m-large-1600.webp"><img src="assets/img/m-large-480.webp" srcset="assets/img/m-large-480.webp 480w, assets/img/m-large-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1211" loading="lazy" alt="Long board with figs, tangerines, blue cheese, prosciutto, walnuts and sage"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/g-7519-1600.webp"><img src="assets/img/g-7519-480.webp" srcset="assets/img/g-7519-480.webp 480w, assets/img/g-7519-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="794" loading="lazy" alt="Vegetable board with peppers, cucumbers, snap peas and carrots fanned around a bowl of dip"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/g-7291-1600.webp"><img src="assets/img/g-7291-480.webp" srcset="assets/img/g-7291-480.webp 480w, assets/img/g-7291-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Red, white and blue board with berries, baked brie with walnuts, macarons and star picks"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7569-1600.webp"><img src="assets/img/g-7569-480.webp" srcset="assets/img/g-7569-480.webp 480w, assets/img/g-7569-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="562" loading="lazy" alt="Long blue table with two big boards, a tower of sliders and a basket of tortilla chips"></button>
+    <button type="button" data-kind="cups" data-full="assets/img/p-cups-wrapped-1600.webp"><img src="assets/img/p-cups-wrapped-480.webp" srcset="assets/img/p-cups-wrapped-480.webp 480w, assets/img/p-cups-wrapped-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Charcuterie cups wrapped in clear bags and tied with twine"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/g-7199-1600.webp"><img src="assets/img/g-7199-480.webp" srcset="assets/img/g-7199-480.webp 480w, assets/img/g-7199-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Palm-leaf board with green grapes, manchego, olives, macarons, apricots and strawberry skewers"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7636-1600.webp"><img src="assets/img/g-7636-480.webp" srcset="assets/img/g-7636-480.webp 480w, assets/img/g-7636-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Whipped cheese topped with tomato and balsamic, with sliced baguette and crackers"></button>
+    <button type="button" data-kind="letters" data-full="assets/img/baby-1600.webp"><img src="assets/img/baby-480.webp" srcset="assets/img/baby-480.webp 480w, assets/img/baby-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="705" loading="lazy" alt="BABY spelled in letter trays on a red checked tablecloth"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7495-1600.webp"><img src="assets/img/g-7495-480.webp" srcset="assets/img/g-7495-480.webp 480w, assets/img/g-7495-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1361" loading="lazy" alt="Long white table of boards, sunflowers, bread and a large basket of crackers"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/m-medium-1600.webp"><img src="assets/img/m-medium-480.webp" srcset="assets/img/m-medium-480.webp 480w, assets/img/m-medium-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="992" loading="lazy" alt="Round board with folded salami, brie, grapes, raspberries, nuts and small jars of honey and jam"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7525-1600.webp"><img src="assets/img/g-7525-480.webp" srcset="assets/img/g-7525-480.webp 480w, assets/img/g-7525-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Small round board of cubed cheese, red grapes, figs and crackers beside a platter of sliders"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/p-xl-1600.webp"><img src="assets/img/p-xl-480.webp" srcset="assets/img/p-xl-480.webp 480w, assets/img/p-xl-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Wide palm-leaf board with black grapes, a salami rose, caprese skewers, apricots and pickles"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7524-1600.webp"><img src="assets/img/g-7524-480.webp" srcset="assets/img/g-7524-480.webp 480w, assets/img/g-7524-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1280" loading="lazy" alt="Dessert stand with brownies and mini muffins behind a vegetable board"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7566-1600.webp"><img src="assets/img/g-7566-480.webp" srcset="assets/img/g-7566-480.webp 480w, assets/img/g-7566-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="973" loading="lazy" alt="Olives in black bowls on a wooden board, with wrapped asparagus and boards behind"></button>
+    <button type="button" data-kind="cups" data-full="assets/img/m-cups-1024.webp"><img src="assets/img/m-cups-480.webp" srcset="assets/img/m-cups-480.webp 480w, assets/img/m-cups-1024.webp 1024w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="1024" height="1024" loading="lazy" alt="Eight charcuterie cups with strawberry, salami, olive and basil skewers"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/p-small-1600.webp"><img src="assets/img/p-small-480.webp" srcset="assets/img/p-small-480.webp 480w, assets/img/p-small-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1088" loading="lazy" alt="Square palm-leaf board with green grapes, macarons, salami roses, cubed cheese and honeycomb"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7522-1600.webp"><img src="assets/img/g-7522-480.webp" srcset="assets/img/g-7522-480.webp 480w, assets/img/g-7522-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="648" loading="lazy" alt="Sliders on a raised board above a basket of cut fruit and two cheese boards"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7497-1600.webp"><img src="assets/img/g-7497-480.webp" srcset="assets/img/g-7497-480.webp 480w, assets/img/g-7497-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="1332" loading="lazy" alt="Long table with a cucumber board, sunflowers, fruit boards and bacon-wrapped bites"></button>
+    <button type="button" data-kind="cups" data-full="assets/img/m-boxes-375.webp"><img src="assets/img/m-boxes-375.webp" srcset="assets/img/m-boxes-375.webp 375w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="375" height="500" loading="lazy" alt="Snack box with a salami rose, two cheeses, grapes, blueberries and crackers"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7565-1600.webp"><img src="assets/img/g-7565-480.webp" srcset="assets/img/g-7565-480.webp 480w, assets/img/g-7565-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="896" loading="lazy" alt="Oval basket of pears, figs and berries at the start of a long blue grazing table"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/m-small-600.webp"><img src="assets/img/m-small-400.webp" srcset="assets/img/m-small-400.webp 400w, assets/img/m-small-600.webp 600w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="600" height="610" loading="lazy" alt="Square board with blue cheese, salami, watermelon, pineapple, pears and breadsticks"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7520-1600.webp"><img src="assets/img/g-7520-480.webp" srcset="assets/img/g-7520-480.webp 480w, assets/img/g-7520-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="648" loading="lazy" alt="Full black-draped grazing table with flowers, sliders, fruit and dessert stands"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7574-1600.webp"><img src="assets/img/g-7574-480.webp" srcset="assets/img/g-7574-480.webp 480w, assets/img/g-7574-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="666" loading="lazy" alt="Sliders, toasts and tomato spread along a blue grazing table"></button>
+    <button type="button" data-kind="boards" data-full="assets/img/m-xl-520.webp"><img src="assets/img/m-xl-520.webp" srcset="assets/img/m-xl-520.webp 520w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="520" height="376" loading="lazy" alt="Extra-large board with three salami roses, brie, grapes, strawberries and pretzels"></button>
+    <button type="button" data-kind="tables" data-full="assets/img/g-7523-1600.webp"><img src="assets/img/g-7523-480.webp" srcset="assets/img/g-7523-480.webp 480w, assets/img/g-7523-960.webp 960w" sizes="(max-width: 720px) 46vw, (max-width: 1000px) 30vw, 22vw" width="960" height="540" loading="lazy" alt="Corner of a grazing table with sliders, a fruit basket, a vegetable board and desserts"></button>
 
-  <section class="block events" id="events">
-    <div class="wrap events-grid">
-      <img class="reveal" src="img/gallery/img_7542.jpg" alt="Grazing spread set up for an event" loading="lazy">
-      <div class="reveal">
-        <span class="eyebrow">Events &amp; custom orders</span>
-        <h2 style="font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 1rem">Grazing tables, number boards &amp; more</h2>
-        <p style="color:var(--muted)">Need something bigger or more personal? We build custom spreads for milestones, corporate events and showers.</p>
-        <ul>
-          <li>Full grazing tables for offices, teams and venues</li>
-          <li>Number &amp; letter boards for birthdays and anniversaries</li>
-          <li>Bulk charcuterie cups and snack boxes for parties</li>
-          <li>Colors and themes to match your celebration</li>
-        </ul>
-        <a class="btn btn-primary" href="#contact">Request a quote</a>
-      </div>
-    </div>
-  </section>
+  </div>
+  <button type="button" class="btn line more" id="more" hidden>Show all photos</button>
+</section>
 
-  <section class="block" id="gallery">
-    <div class="wrap">
-      <div class="head reveal">
-        <span class="eyebrow">Gallery</span>
-        <h2>Fresh off the board</h2>
-        <p>A look at some of our recent creations. Tap any photo to see it larger.</p>
-      </div>
-      <div class="gallery" id="galleryGrid"></div>
-    </div>
-  </section>
+<section class="order" id="order" aria-labelledby="order-h">
+  <div class="wrap">
+    <div class="ask">
+      <h2 id="order-h">Send Casey your order</h2>
+      <p class="lede">Fill in what you know. It writes a text message for you to send, and Casey replies to confirm the details.</p>
 
-  <section class="block contact" id="contact">
-    <div class="wrap contact-grid">
-      <div class="reveal">
-        <div class="head" style="margin-bottom:2rem">
-          <span class="eyebrow">Let's plan your spread</span>
-          <h2>Get in touch</h2>
-          <p>Call or text Casey to place an order, ask about custom work, or check availability for your date.</p>
-        </div>
-        <div class="info">
-          <div class="info-item"><div class="ic">👋</div><div><small>Owner</small><strong>Casey McClain</strong></div></div>
-          <div class="info-item"><div class="ic">📞</div><div><small>Call or text</small><a href="tel:+14054765526">(405) 476-5526</a></div></div>
-          <div class="info-item"><div class="ic">🕘</div><div><small>Hours</small><strong>9:00 am – 5:00 pm</strong></div></div>
-        </div>
-      </div>
-      <form id="orderForm" class="reveal">
-        <h3>Order inquiry</h3>
-        <label>Name<input name="name" required autocomplete="name"></label>
-        <label>Event date<input name="date" type="date"></label>
-        <label>What are you interested in?
-          <select name="item">
-            <option>Charcuterie Cups</option><option>Snack Boxes</option><option>Small Board</option><option>Medium Board</option><option>Large Board</option><option>X-Large Board</option><option>Grazing Table / Custom</option>
-          </select>
-        </label>
-        <label>Guest count<input name="guests" type="number" min="1" inputmode="numeric"></label>
-        <label class="full">Details<textarea name="msg" placeholder="Theme, colors, dietary needs, pickup or delivery…"></textarea></label>
-        <button class="btn btn-primary" type="submit">Text my request to Casey</button>
-        <p class="hint">Opens your messaging app with your request filled in, ready to send.</p>
+      <ul class="lines" id="lines" aria-label="Items in your order"></ul>
+      <p class="empty" id="empty">Nothing added yet. Pick something from <a href="#boards">the menu</a>, or just describe what you need below.</p>
+
+      <form id="details" novalidate>
+        <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name"></p>
+        <p><label for="f-date">Date you need it</label><input id="f-date" name="date" type="date"></p>
+        <p><label for="f-people">Number of people</label><input id="f-people" name="people" inputmode="numeric" maxlength="5"></p>
+        <p><label for="f-place">Town or venue</label><input id="f-place" name="place" autocomplete="off"></p>
+        <p class="full"><label for="f-notes">Anything else</label><textarea id="f-notes" name="notes" rows="3" placeholder="Allergies, colors, theme, favorite cheeses"></textarea></p>
+        <p class="full"><label for="f-email">Email, only if you&rsquo;d like updates and promotions</label><input id="f-email" name="email" type="email" autocomplete="email"></p>
       </form>
     </div>
-  </section>
+
+    <div class="send">
+      <h3 id="msg-h">Your message</h3>
+      <div class="bubble" id="bubble" aria-labelledby="msg-h"></div>
+      <div class="send-actions">
+        <a class="btn light" id="send-text" href="sms:+14054765526">Text it to Casey</a>
+        <button type="button" class="btn line-light" id="copy">Copy the message</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+      <dl>
+        <div><dt>Call or text Casey McClain</dt><dd><a href="tel:+14054765526">(405) 476-5526</a></dd></div>
+        <div><dt>Hours <span id="open-now"></span></dt><dd>Monday to Friday, 9 am to 5 pm</dd></div>
+        <div><dt>Prefer to pay online?</dt><dd><a href="https://amazingrazinboardsllc.com/ols/products">Check out at the online shop</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  <div class="wrap foot">
-    <a href="#top" class="logo"><span class="logo-mark">ag</span>Amazin Grazin Boards LLC</a>
-    <span>© <span id="yr"></span> Amazin Grazin Boards LLC · (405) 476-5526</span>
+  <div class="wrap">
+    <svg class="label" viewBox="0 0 1000 1000" aria-hidden="true"><use href="#label"/></svg>
+    <p>&copy; <span id="year">2026</span> Amazing Grazin Boards LLC<br><a href="tel:+14054765526">(405) 476-5526</a></p>
+    <p><a href="#top">Back to top</a></p>
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
-  <button class="lb-btn lb-close" aria-label="Close">✕</button>
-  <button class="lb-btn lb-prev" aria-label="Previous photo">‹</button>
-  <img alt="">
-  <button class="lb-btn lb-next" aria-label="Next photo">›</button>
-</div>
+<nav class="bar" aria-label="Quick contact">
+  <a href="tel:+14054765526">Call</a>
+  <a href="sms:+14054765526">Text</a>
+  <a class="order-link" href="#order">My order<span class="count" data-count hidden>0</span></a>
+</nav>
 
-<script>
-const photos=["7601","7569","7226","7519","7541","7199","7228","7490","7542","7636","7403","7500","7497","7210","7291","7495"];
-const grid=document.getElementById('galleryGrid');
-photos.forEach((p,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Open photo '+(i+1));b.innerHTML=`<img src="img/gallery/img_${p}.jpg" alt="Charcuterie creation ${i+1}" loading="lazy">`;b.onclick=()=>openLb(i);grid.appendChild(b)});
-const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img');let cur=0;
-function show(i){cur=(i+photos.length)%photos.length;lbImg.src=`img/gallery/img_${photos[cur]}.jpg`;lbImg.alt=`Charcuterie creation ${cur+1}`}
-function openLb(i){show(i);lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lb-close').focus()}
-function closeLb(){lb.classList.remove('open');document.body.style.overflow='';grid.children[cur]?.focus()}
-lb.querySelector('.lb-close').onclick=closeLb;lb.querySelector('.lb-prev').onclick=()=>show(cur-1);lb.querySelector('.lb-next').onclick=()=>show(cur+1);
-lb.onclick=e=>{if(e.target===lb)closeLb()};
-document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+<dialog id="viewer" aria-label="Photo viewer">
+  <img id="v-img" alt="">
+  <p id="v-cap"></p>
+  <button type="button" id="v-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button type="button" id="v-next" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+  <button type="button" id="v-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</dialog>
 
-const tog=document.querySelector('.menu-toggle'),ul=document.querySelector('.nav ul');
-tog.onclick=()=>{const o=ul.classList.toggle('open');tog.setAttribute('aria-expanded',o)};
-ul.querySelectorAll('a').forEach(a=>a.onclick=()=>{ul.classList.remove('open');tog.setAttribute('aria-expanded',false)});
-
-document.getElementById('orderForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
-  const body=`Hi Casey! Order inquiry from ${f.get('name')}.\nInterested in: ${f.get('item')}${f.get('guests')?`\nGuests: ${f.get('guests')}`:''}${f.get('date')?`\nDate: ${f.get('date')}`:''}${f.get('msg')?`\nDetails: ${f.get('msg')}`:''}`;
-  location.href='sms:+14054765526?&body='+encodeURIComponent(body)};
-
-document.getElementById('yr').textContent=new Date().getFullYear();
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
